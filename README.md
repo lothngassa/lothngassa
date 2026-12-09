@@ -14,6 +14,67 @@ I never ship code I cannot explain and repair on my own.
 
 <br>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_agents-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_agents-light.svg">
+  <img alt="AI agents and automation. Each one is measured on a test set before anyone relies on it. The model does one job; the rules, the tests and the final call stay with people." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_agents-dark.svg" width="100%">
+</picture>
+
+<br>
+
+<a href="https://github.com/lothngassa/lead-qualification-agent">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/lead-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/lead-light.webp">
+  <img alt="Lead qualification agent: Claude scores every inbound lead against the ideal customer profile, explains why and routes it to the CRM, a nurture list, the bin or a person. 50 of 50 test leads scored as labelled, twice, 0 critical errors, the 3 prompt injections sent to a person. Shown: a real decision on a demo lead, hot, 92 out of 100, routed to the CRM." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/lead-dark.webp" width="100%">
+</picture>
+</a>
+
+<p>
+<a href="https://github.com/lothngassa/lead-qualification-agent"><b>Repository</b> ↗</a>&emsp;
+<a href="https://github.com/lothngassa/lead-qualification-agent/blob/main/eval/results/2026-12-09_test_run1.md">Test results ↗</a>
+</p>
+
+<br>
+
+<a href="https://github.com/lothngassa/n8n-ai-lead-qualification">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/n8n-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/n8n-light.webp">
+  <img alt="The same lead agent as an n8n workflow of 20 nodes, generated from the Python code. 48 and 49 of 50 test leads placed as labelled, 10 of 10 hot leads to sales, 3 of 3 injections to a person, 0 critical errors. Shown: a live run in n8n, the green path is the one a hot lead took." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/n8n-dark.webp" width="100%">
+</picture>
+</a>
+
+<p>
+<a href="https://github.com/lothngassa/n8n-ai-lead-qualification"><b>Repository</b> ↗</a>&emsp;
+<a href="https://cdn.jsdelivr.net/gh/lothngassa/lead-qualification-agent@01069cb/n8n/demo/n8n-demo.mp4">Watch the 65-second demo ↗</a>
+</p>
+
+<br>
+
+<a href="https://github.com/lothngassa/ai-news-mcp">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/mcp-dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/mcp-light.webp">
+  <img alt="MCP server: Claude answers questions from an archive of 31 daily AI news briefs through 4 read-only tools. The right first tool call on 40 of 40 questions, twice. Shown: a real Claude session about Nvidia news in November 2026, shortened." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/mcp-dark.webp" width="100%">
+</picture>
+</a>
+
+<p>
+<a href="https://github.com/lothngassa/ai-news-mcp"><b>Repository</b> ↗</a>&emsp;
+<a href="https://cdn.jsdelivr.net/gh/lothngassa/ai-news-mcp@ba57f40/docs/video/ai-news-mcp-demo.mp4">Watch the 84-second demo ↗</a>
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_products-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_products-light.svg">
+  <img alt="Products" src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/head_products-dark.svg" width="100%">
+</picture>
+
+<br>
+
 <a href="https://lothngassa.com/en/projets/nexya/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/nexya-dark.webp">
@@ -60,7 +121,7 @@ I never ship code I cannot explain and repair on my own.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/stack-light.svg">
-  <img alt="Toolkit. AI and data: Python, scikit-learn, TensorFlow, Keras, pandas, NumPy, RAG, pgvector. Back end: FastAPI, Django REST Framework, PostgreSQL, Supabase, SQL, NoSQL. Apps: Flutter, Dart, React, TypeScript, three.js, Tailwind CSS. Shipping: Docker, Linux, GitHub Actions, Prometheus, Grafana, Git." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/stack-dark.svg" width="100%">
+  <img alt="Toolkit. AI and data: Python, scikit-learn, TensorFlow, Keras, pandas, NumPy, RAG, pgvector. Agents: Claude, MCP, n8n, Gemini, LLM evals, HubSpot. Back end: FastAPI, Django REST Framework, PostgreSQL, Supabase, SQL, NoSQL. Apps: Flutter, Dart, React, TypeScript, three.js, Tailwind CSS. Shipping: Docker, Linux, GitHub Actions, Prometheus, Grafana, Git." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/stack-dark.svg" width="100%">
 </picture>
 
 <br>
