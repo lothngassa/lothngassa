@@ -2,13 +2,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/hero-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/hero-light.webp">
-  <img alt="Loth Ngassa. Software Engineer, AI and Data, Tech Entrepreneur. Looking for a 12 to 16 week internship from 10 May 2027, in data science, machine learning or generative AI." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/hero-dark.webp" width="100%">
+  <img alt="Loth Ngassa. Software Engineer, AI and Data, Tech Entrepreneur. Founder of Nexyalabs, creator of NEXYA AI." src="https://raw.githubusercontent.com/lothngassa/lothngassa/main/assets/hero-dark.webp" width="100%">
 </picture>
 </a>
 
 <br>
 
-I build products end to end, from the database schema to the app in the store. I trained as a software engineer at the École Nationale Supérieure Polytechnique de Douala (4th out of 126) and I am now specialising in Data and AI at JUNIA ISEN, in Lille. I founded [Nexyalabs](https://nexyalabs.com).
+I build products end to end, from the database schema to the app in the store. I trained as a software engineer at the École Nationale Supérieure Polytechnique de Douala (4th out of 126) and I am now completing a master's in Data Science and Artificial Intelligence, toward a second engineering degree. I founded [Nexyalabs](https://nexyalabs.com).
 
 I never ship code I cannot explain and repair on my own.
 
@@ -74,4 +74,4 @@ I never ship code I cannot explain and repair on my own.
 
 <br>
 
-<sub>En français : Loth Ngassa (nom complet Loth Ivan Ngassa Yimga) est ingénieur logiciel et entrepreneur technologique à Lille. Diplômé en génie logiciel de l'École Nationale Supérieure Polytechnique de Douala, il se spécialise en Data et Intelligence Artificielle à JUNIA ISEN. Il a fondé Nexyalabs et créé NEXYA AI. Portfolio : <a href="https://lothngassa.com/">lothngassa.com</a>, biographie : <a href="https://lothngassa.com/bio/">Qui est Loth Ngassa ?</a></sub>
+<sub>En français : Loth Ngassa (nom complet Loth Ivan Ngassa Yimga) est ingénieur logiciel et entrepreneur technologique. Diplômé en génie logiciel de l'École Nationale Supérieure Polytechnique de Douala, il prépare un master en Data Science et Intelligence Artificielle, vers un second diplôme d'ingénieur. Il a fondé Nexyalabs et créé NEXYA AI. Portfolio : <a href="https://lothngassa.com/">lothngassa.com</a>, biographie : <a href="https://lothngassa.com/bio/">Qui est Loth Ngassa ?</a></sub>
